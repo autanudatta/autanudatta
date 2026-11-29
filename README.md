@@ -1,5 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=autanudatta&label=Profile%20Views&color=2B90FF&style=flat-square" alt="Profile Views" />
   <img src="./github_banner.jpeg" alt="Autanu Datta — Full Stack Web Developer" width="100%" />
 </p>
 
@@ -258,11 +259,6 @@ A **maternal & child health platform** built at DNA Hack for Health 2026 — con
   <img src="https://streak-stats.demolab.com/?user=autanudatta&background=0B132B&border=1E293B&stroke=1E293B&ring=38BDF8&fire=2B90FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=10" alt="GitHub Streak" />
 </div>
 
-### 📈 Contribution Activity Graph
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=autanudatta&bg_color=0B132B&color=94A3B8&line=2B90FF&point=38BDF8&area=true&area_color=1D4ED8&hide_border=true" alt="Contribution Activity Graph" width="100%" />
-</div>
-
 ### 🐍 Contribution Snake
 <div align="center">
   <picture>
@@ -316,7 +312,6 @@ A **maternal & child health platform** built at DNA Hack for Health 2026 — con
     🚀 Open to Web Development Internships & Entry-Level Roles
   </sub>
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=autanudatta&label=Profile%20Views&color=2B90FF&style=flat-square" alt="Profile Views" />
 </div>
 
 <!-- Animated Footer Wave (Matches your banner's deep-navy to cyan gradient) -->
